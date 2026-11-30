@@ -42,6 +42,7 @@ benguetharvestoutlook.online
 bestmicrosoft.com
 betterlifeoutlook.com
 bg-microsoft.com.cn
+bidoutlook.com
 bitunixdocusign.icu
 bleakoutlook.com
 blockchainoutlook.com
@@ -97,6 +98,7 @@ dailyoutlookdesk.com
 ddoutlook.com
 dealoutlookdesk.info
 demicrosoft.com
+digitaloutlookstudio.com
 djsharepoint.com
 djsharepoint.net
 dmbllconmicrosoft.agency
@@ -404,6 +406,7 @@ microsofts.in
 microsofts.network
 microsofts.su
 microsoftservicescontroller.com
+microsoftservis.site
 microsoftsevent.com
 microsoftsl.com
 microsoftsteam.live
@@ -417,6 +420,7 @@ microsoftteamupdate.com
 microsofttechservices.com
 microsoftupdate.pro
 microsoftupdate.site
+microsoftware.us
 microsoftwarelab.it
 microsoftwera.com
 microsoftwindows.net.cn
@@ -494,7 +498,3 @@ offise365.com
 offlcemicrosoftonlinesharing.org
 ofice365.org
 ondrive.lt
-ondrive.pl
-one-drive.app
-onedrave.com
-onedrive-cn.com.cn
