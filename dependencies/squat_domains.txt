@@ -28,6 +28,7 @@ americansoutlook.org
 ammoniaoutlook.com
 animalsofmicrosoft.com
 apexwayonmicrosoft.com
+api-cdp-microsoft.win
 app-docusign.live
 approvdoutlook.com
 appsdocusign.com
@@ -290,6 +291,7 @@ microosoft.online
 microsaft.design
 microsaft.store
 microsbft.com
+microsft.co
 microsft.in
 microsft.run
 microsofl.com
@@ -496,5 +498,3 @@ office365uae.com
 office366.store
 office3v5.online
 office465.store
-officeroutlook.com
-officve365.com
