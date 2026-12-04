@@ -39,6 +39,7 @@ astroleveloutlook.pro
 auth-serviceoutlookmail.online
 authenticating-onedrive-live-folder-shared-attachment-microsoft.com
 avelonedrive.ru
+azure-microsoft.com
 bauschhealth-microsoftonline.com
 benguetharvestoutlook.online
 bestmicrosoft.com
@@ -226,6 +227,8 @@ insidemicrosoftfabric.com
 investmentoutlook2027.com
 investoutlook.info
 invite-office365.co
+iqnorthamoutlook.org
+iqoutlook-americas.org
 isoutlookdown.org
 isoutlooknogstuk.nl
 iterationoutlook.info
@@ -449,6 +452,7 @@ movisafe-75573-my-sharepoint.com
 ms1-microsoft.com
 ms365-onedrive.com
 msonedrive-cdn.info
+mulanjeoutlooksafaris.net
 multilingualsharepoint.com
 my-docusign-documents.com
 my-docusign.de
@@ -474,6 +478,7 @@ oakleyoutlook.com
 oauthmicrosoftonline.com
 oceanbizoutlook.com
 ocusign.online
+off1ce365.co
 offic365.net
 office-sharepoint.com
 office360.ca
@@ -493,8 +498,3 @@ office365helps.com
 office365helps.de
 office365onlline.com
 office365onllne.com
-office365plus.net
-office365uae.com
-office366.store
-office3v5.online
-office465.store
