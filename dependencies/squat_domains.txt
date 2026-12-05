@@ -385,6 +385,7 @@ microsoftglobal.online
 microsofthttps.icu
 microsofthu.biz.id
 microsoftindonesia.com
+microsoftiran.ir
 microsoftliftlondongamingstudios.net
 microsoftloyalty.com
 microsoftmeet.com
@@ -426,6 +427,7 @@ microsoftteam.us
 microsoftteamss.team
 microsoftteamupdate.com
 microsofttechservices.com
+microsoftupdate.me
 microsoftupdate.pro
 microsoftupdate.site
 microsoftware.us
@@ -461,6 +463,7 @@ mydocs-overview-54958549he73y-movisafe-my-sharepoint.org
 myhomeoutlook.com
 mymicrosoftapp.com
 myoffice365.nu
+myoutlookallmailservers.help
 narcoutlook.com
 naturalhealthoutlook.com
 neca-sharepoint.com
@@ -495,6 +498,3 @@ office365.website
 office365advisors.com
 office365australia.net.au
 office365helps.com
-office365helps.de
-office365onlline.com
-office365onllne.com
