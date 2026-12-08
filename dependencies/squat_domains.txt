@@ -38,6 +38,7 @@ arabianoutlooksa.com
 astroleveloutlook.pro
 auth-serviceoutlookmail.online
 authenticating-onedrive-live-folder-shared-attachment-microsoft.com
+avalancheoutlook.com
 avelonedrive.ru
 azure-microsoft.com
 bauschhealth-microsoftonline.com
@@ -338,6 +339,7 @@ microsoft-teans.com
 microsoft-tech-room.ru
 microsoft-thesamplefactory.net
 microsoft-vault.cc
+microsoft-vn.com
 microsoft-windowsupdate.com
 microsoft-winupdate.com
 microsoft.com.mw
@@ -349,6 +351,7 @@ microsoft365-techsupport.com
 microsoft365.plus
 microsoft365.se
 microsoft365australia.net
+microsoft365mailreply.digital
 microsoft365norfolk.co.uk
 microsoft365online.cloud
 microsoft365toolbox.io
@@ -495,6 +498,3 @@ office365-cloud-sync-service.tech
 office365-jpn.com
 office365-login.be
 office365-security-alert.com
-office365-sync.net
-office365-view-message.online
-office365.fit
