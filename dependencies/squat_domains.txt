@@ -41,6 +41,7 @@ authenticating-onedrive-live-folder-shared-attachment-microsoft.com
 avalancheoutlook.com
 avelonedrive.ru
 azure-microsoft.com
+azure-microsoftonline.com
 bauschhealth-microsoftonline.com
 benguetharvestoutlook.online
 bestmicrosoft.com
@@ -497,4 +498,3 @@ office365-13.de
 office365-cloud-sync-service.tech
 office365-jpn.com
 office365-login.be
-office365-security-alert.com
