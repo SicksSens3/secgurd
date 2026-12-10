@@ -8,6 +8,7 @@
 2-sa-sharepoint.com
 24950outlookdrive.com
 360behavioralhealth-microsoft.com
+365onedrive.icu
 676132-microsoft.com
 85outlook.com
 958004-microsoft.com
@@ -328,6 +329,7 @@ microsoft-recover.com
 microsoft-reset-verification.com
 microsoft-s.com.cn
 microsoft-security-update.online
+microsoft-security.cz
 microsoft-splashmaps.online
 microsoft-store.co
 microsoft-support-training.com
@@ -394,6 +396,7 @@ microsofthu.biz.id
 microsoftindonesia.com
 microsoftiran.ir
 microsoftliftlondongamingstudios.net
+microsoftlogin.online
 microsoftloyalty.com
 microsoftmeet.com
 microsoftmt.com
@@ -495,6 +498,3 @@ office-sharepoint.com
 office360.ca
 office364.net
 office365-13.de
-office365-cloud-sync-service.tech
-office365-jpn.com
-office365-login.be
