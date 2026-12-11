@@ -22,6 +22,7 @@ acquireroutlook.pro
 acquisitionoutlook.info
 agencybenefitsoutlook.com
 airlineoutlook.com
+allrayspaceshiponmicrosoft.com
 allsportsoffice365.com
 amberlightoutlook.com
 americanredcross-mysharepoint.com
@@ -96,6 +97,7 @@ coreoutlook.pro
 corp-microsoft.com
 creativeoutlookmarketing.com
 creststonedriveways.co.uk
+cripps-sharepoint.com
 crm-delivery-microsoft.com
 crocobet-microsoft.com
 crowngiantoutlook.biz
@@ -225,6 +227,7 @@ houtlooktegels.nl
 how-to-send-a-fax-via-email-outlook.com
 https-office365.com
 icefishoutlookcenter.shop
+imagingoutlook.com
 inbox-outlook.com
 info-microsoft.info
 infraoutlook.com
@@ -260,6 +263,7 @@ live-sharepoint.com
 lloutlook.com
 login-microsoft-cloud.pl
 login-microsoft.blog
+login-microsoft365.nl
 login-microsoftonline.cz
 login-outlook.live
 loginmicrosoftonline.cloud
@@ -309,6 +313,8 @@ microsoft-africa.org
 microsoft-agnew.online
 microsoft-ai-news.com
 microsoft-auth.support
+microsoft-cloudinfra.com
+microsoft-computeservices.com
 microsoft-defender.be
 microsoft-edu.co.kr
 microsoft-en-us-si.com
@@ -330,6 +336,7 @@ microsoft-reset-verification.com
 microsoft-s.com.cn
 microsoft-security-update.online
 microsoft-security.cz
+microsoft-service-center.online
 microsoft-splashmaps.online
 microsoft-store.co
 microsoft-support-training.com
@@ -463,6 +470,7 @@ motionoutlook.pro
 movisafe-75573-my-sharepoint.com
 ms1-microsoft.com
 ms365-onedrive.com
+msdefender-microsoft.org
 msonedrive-cdn.info
 mulanjeoutlooksafaris.net
 multilingualsharepoint.com
@@ -481,6 +489,7 @@ net-microsoft.com
 neweraoutlook.com
 newmicrosoftupdate.store
 newoutlookcenter.org
+newoutlookopticalnv.com
 noficationsoutlookoffice365.me
 northbeachoutlook.com
 notes-to-outlook.com
@@ -489,12 +498,3 @@ noutlook.store
 novaoutlook.digital
 nutritionaloutlook.online
 oakleyoutlook.com
-oauthmicrosoftonline.com
-oceanbizoutlook.com
-ocusign.online
-off1ce365.co
-offic365.net
-office-sharepoint.com
-office360.ca
-office364.net
-office365-13.de
