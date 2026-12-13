@@ -339,6 +339,7 @@ microsoft-s.com.cn
 microsoft-security-update.online
 microsoft-security.cz
 microsoft-service-center.online
+microsoft-service-center.ru
 microsoft-splashmaps.online
 microsoft-store.co
 microsoft-support-training.com
@@ -419,6 +420,7 @@ microsoftonline-sharepoint.online
 microsoftonline.business
 microsoftonline.com.lc
 microsoftonlinecommonoauth.com
+microsoftonlineomliae.cv
 microsoftonlinesecurity.shop
 microsoftoutage.com
 microsoftpdf.com
@@ -496,5 +498,3 @@ noficationsoutlookoffice365.me
 northbeachoutlook.com
 notes-to-outlook.com
 notescontactstooutlook.com
-noutlook.store
-novaoutlook.digital
