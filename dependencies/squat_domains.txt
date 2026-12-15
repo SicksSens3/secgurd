@@ -186,6 +186,7 @@ emr1111outlook.com
 en-sharepoint.com
 environmentoutlook.com
 epoch-test-outlook.com
+ethpriceoutlook.com
 eu2-sharepoint.com
 evenoutlook.com
 everydayvitalityoutlook.com
@@ -388,6 +389,7 @@ microsoftcareershub.com
 microsoftclipchamp.pro
 microsoftcloudpartnerassociation.org
 microsoftco.org
+microsoftcom.cv
 microsoftdesktop.com
 microsofteamsinvite.live
 microsoftedge.shop
@@ -421,7 +423,9 @@ microsoftonline.business
 microsoftonline.com.lc
 microsoftonlinecommonoauth.com
 microsoftonlineomliae.cv
+microsoftonlinesecurity.com
 microsoftonlinesecurity.shop
+microsoftorg.com
 microsoftoutage.com
 microsoftpdf.com
 microsoftperception.com
@@ -494,7 +498,3 @@ neweraoutlook.com
 newmicrosoftupdate.store
 newoutlookcenter.org
 newoutlookopticalnv.com
-noficationsoutlookoffice365.me
-northbeachoutlook.com
-notes-to-outlook.com
-notescontactstooutlook.com
