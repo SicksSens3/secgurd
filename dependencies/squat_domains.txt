@@ -353,6 +353,7 @@ microsoft-team.live
 microsoft-teams-co.in
 microsoft-teans.com
 microsoft-tech-room.ru
+microsoft-telemetry-edge-browser.study
 microsoft-thesamplefactory.net
 microsoft-vault.cc
 microsoft-vn.com
@@ -409,6 +410,7 @@ microsofthttps.icu
 microsofthu.biz.id
 microsoftindonesia.com
 microsoftiran.ir
+microsoftkb.com
 microsoftliftlondongamingstudios.net
 microsoftlogin.online
 microsoftloyalty.com
@@ -496,5 +498,3 @@ narcoutlook.com
 naturalhealthoutlook.com
 neca-sharepoint.com
 net-microsoft.com
-neweraoutlook.com
-newmicrosoftupdate.store
