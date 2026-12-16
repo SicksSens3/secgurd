@@ -126,6 +126,7 @@ docu-sign.ch
 docu-sign.info
 document-authentication-docusign-admin.com
 docusign-acme.com
+docusign-app.de
 docusign-invoices.com
 docusign-verify.co
 docusign.com.bi
@@ -144,6 +145,7 @@ docusignaturef.vu
 docusignauthv2.com
 docusigndocument.com
 docusignedhere.com
+docusigneronline.lat
 docusignfileinstaller.help
 docusignfilesinstaller.help
 docusignhere.com
@@ -496,5 +498,3 @@ neca-sharepoint.com
 net-microsoft.com
 neweraoutlook.com
 newmicrosoftupdate.store
-newoutlookcenter.org
-newoutlookopticalnv.com
