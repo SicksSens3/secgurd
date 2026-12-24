@@ -153,6 +153,7 @@ docusigneronline.lat
 docusignfileinstaller.help
 docusignfilesinstaller.help
 docusignhere.com
+docusigniinstall.help
 docusigningei.net
 docusignlettersnews.blog
 docusignne.icu
@@ -223,6 +224,7 @@ goterraoutlook.pro
 govpointeoutlook.us
 grandoutlookjhb.co.za
 granitecapitaloutlook.help
+grayscaleoffice365.com
 growthoutlookdesk.info
 growthoutlookzone.info
 grvtdocusignsetup.icu
@@ -405,6 +407,7 @@ microsoftclipchamp.pro
 microsoftcloudpartnerassociation.org
 microsoftco.org
 microsoftcom.cv
+microsoftdefenderanalytics.com
 microsoftdesktop.com
 microsofteamsinvite.live
 microsoftedge.shop
@@ -495,6 +498,3 @@ mivcrosoft.com
 modernhouseoutlook.my.id
 moneyballoutlook.com
 moneywiseoutlook.com
-mortgagerateoutlook.com
-motionoutlook.pro
-movisafe-75573-my-sharepoint.com
