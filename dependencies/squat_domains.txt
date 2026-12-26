@@ -337,6 +337,7 @@ microsoft-computeservices.com
 microsoft-defender.be
 microsoft-edu.co.kr
 microsoft-en-us-si.com
+microsoft-group.link
 microsoft-hk.com
 microsoft-issatso.dev
 microsoft-key.online
@@ -411,6 +412,7 @@ microsoftco.org
 microsoftcom.cv
 microsoftdefenderanalytics.com
 microsoftdesktop.com
+microsoftdubai.com
 microsofteamsinvite.live
 microsoftedge.shop
 microsoftedge1688330.com
@@ -433,6 +435,7 @@ microsoftlogin.online
 microsoftloyalty.com
 microsoftmeet.com
 microsoftmt.com
+microsoftncsi.com
 microsoftnodek.com
 microsoftoffice365live.com
 microsoftoine.com
@@ -476,6 +479,7 @@ microsofttalentagency.com
 microsoftteam.us
 microsoftteamss.team
 microsoftteamupdate.com
+microsofttechnology.com
 microsofttechservices.com
 microsoftupdate.me
 microsoftupdate.pro
@@ -494,7 +498,3 @@ mijn-office365.nl
 miraoutlookcompany.com
 mirosoft.app
 mirosoft.cloud
-mirosoft.eu
-miscrosoft.online
-mivcrosoft.com
-modernhouseoutlook.my.id
