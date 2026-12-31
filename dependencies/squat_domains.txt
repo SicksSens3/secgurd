@@ -188,6 +188,7 @@ ecofactpolicyoutlook.com
 ecolab-onmicrosoft.com
 ecomoutlook.com
 efile-sharepointfile-pdfshare.com
+ekamatmicrosoft.com
 elevatecleaningco2026outlookcom.com
 elmstonedriveways.co.uk
 emailnotifications-microsoft.com
@@ -370,12 +371,14 @@ microsoft-support.win
 microsoft-system.com
 microsoft-team.live
 microsoft-teams-co.in
+microsoft-teamsv.com.cn
 microsoft-teans.com
 microsoft-tech-room.ru
 microsoft-telemetry-edge-browser.study
 microsoft-thesamplefactory.net
 microsoft-vault.cc
 microsoft-vn.com
+microsoft-windows-support.cc
 microsoft-windowsupdate.com
 microsoft-winupdate.com
 microsoft.com.mw
@@ -495,6 +498,3 @@ microsoftwindows.net.cn
 microsoftworldofwarcraft.com
 microsolt.info
 microssoft.net
-microsuft.one
-mifrosoft.com
-mijn-office365.be
